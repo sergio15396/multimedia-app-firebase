@@ -5,8 +5,6 @@ package-lock.json
 # Archivos del servidor (ya no se usan)
 server.js
 Procfile
-server.py
-start.bat
 
 # Archivos temporales
 uploads/
