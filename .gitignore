@@ -1,0 +1,21 @@
+# Dependencias
+node_modules/
+package-lock.json
+
+# Archivos del servidor (ya no se usan)
+server.js
+Procfile
+server.py
+start.bat
+
+# Archivos temporales
+uploads/
+*.log
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Archivos de entorno
+.env
+.env.local
